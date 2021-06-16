@@ -10,12 +10,12 @@
 ## 2. Hosting on Heroku
 
 ## 3. Spots
-* example
+* Logged in users will have ability to book spots and upload spots. 
+* Logged out/in users can search for available spots. 
 
 ## 4. Users
-* Logged in users will have first name, last name, email, password, and an array for thumbs up and thumbs down. 
-* Logged in Users can review movies as well as put them onto a 'watched' or 'to watch' list. 
-* 
+* Logged in users will have first name, last name, email, password, profile url, age, and an about me.
+* Users will be able to upload spots, reviews and make bookings. 
 
 ## 5. Reviews
 * Logged in users can add/edit/delete one review per spot.
