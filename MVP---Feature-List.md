@@ -23,13 +23,14 @@
 * Sort reviews by rating, date etc... 
 
 ## 6. Bookings
-* Logged in users can make bookings.
+* Logged in users can make, update and, delete bookings.
+* Logged in users will be able to see upcoming and previous bookings on main dashboard.
 
 ## 7. Spot Search
 * Logged in users can search for spot availability by date and place.
+* Search link will include search parameters for seamless sharing.
 
 ## 7. BONUS Messaging 
-* example
-
+* Logged in users can message other users
 ## 8. Bonus User/host Profiles
-* example
+* User can activate host profile.
