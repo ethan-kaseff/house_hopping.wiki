@@ -10,7 +10,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * CREATE - POST `/api/spots/create`
 * READ - GET `/api/spots/:id`
 * UPDATE - POST `/api/spots/:id`
-* DELETE - DELETE `/api/spots/:id/`
+* DELETE - DELETE `/api/spots/:id`
 
 ## SPOTS SEARCH 
 * READ - GET `/api/spots/:start/:end/:location`
