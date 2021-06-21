@@ -39,7 +39,6 @@
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| content     | string    | not null              |
 | spot_id     | integer.  | not null              |
 | user_id     | integer   | not null, foreign key |
 | start_date  | date      | not null              |
