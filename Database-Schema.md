@@ -1,5 +1,3 @@
-![](https://previews.dropbox.com/p/thumb/ABOQ0USGf1Pg22NFJhDljU1NCLAat01tt-AXY9YN-8sWqhILfBYpdixIQJefIUDsURDyEV14toaO1jpgMmYWiH8ziymO6uPe3GH73lA0udvq4Z4B9QOVdwDKasAlh6vzt_RwMtISjvKCf9w3ZsZHi7QggUCdFpTdnew3zEKRIl8XWV6opP6ue8Ul-QG0MGtdOuGP19LPhVVePSeUWnvyp-muEZ5v1Vv9eYmweAZyI_tI2M1lFycSQ7iNZHxuzqWil5X4r767qNCBeqOFFYQDCPUDg5V3gZvSyfCF-Xx9N78gVRKJfBmnqDc3O1yNeWE4AUqbEL_824368vPCpQ5QHPw7G_s-6G6F4HFXPnDH72ClMA/p.png?fv_content=true&size_mode=5)
-
 # **Database Schema**
 
 ## `Users`
